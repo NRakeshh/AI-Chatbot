@@ -1,0 +1,21 @@
+cohere
+firebase-admin
+langchain
+langchain-cohere
+langchain-community
+langchain-core
+langchain-google-firestore
+langchain-openai
+openpyxl
+pandas
+pdf2image
+pillow
+pinecone
+PyPDF2
+pytesseract
+python-docx
+python-dotenv
+qdrant-client
+streamlit
+
+# Install Tesseract OCR and Poppler separately for OCR/PDF image conversion.
