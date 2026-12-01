@@ -63,7 +63,7 @@ def main():
                     chunk_size=500,
                     chunk_overlap=100,
                 )
-                chunks = splitter.split_text(content)
+                chunks = splitter.split_text(content)[:1]
 
                 st.session_state.vector_db.upload(chunks)
                 st.success(" File content uploaded to vector DB.")

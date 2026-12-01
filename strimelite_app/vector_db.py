@@ -71,7 +71,7 @@ class VectorDBManager:
         if self.db_choice == "pinecone":
             vectors = [
                 {
-                    "id": str(i),
+                    "id": "document",
                     "values": embeddings[i],
                     "metadata": {"text": texts[i]},
                 }
